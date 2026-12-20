@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Hashiri moved to [github.com/Sumizuri/Hashiri](https://github.com/Sumizuri/Hashiri).** New code and issues happen there. This copy stays so older links keep working.
+
 # Hashiri
 
 Hashiri is an engine that runs sources in the Inkstone format.
